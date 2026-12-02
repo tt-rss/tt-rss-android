@@ -1,4 +1,5 @@
 <resources>
+    <color name="selected_feed_background">#E5E7EB</color>
     <color name="md_theme_primary">#226488</color>
     <color name="md_theme_onPrimary">#FFFFFF</color>
     <color name="md_theme_primaryContainer">#C7E7FF</color>

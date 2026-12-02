@@ -5,7 +5,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     app:strokeWidth="0dp"
-    app:cardBackgroundColor="?colorTertiaryContainer"
+    app:cardBackgroundColor="@color/selected_feed_background"
     android:layout_height="wrap_content">
 
     <LinearLayout
@@ -28,7 +28,7 @@
             android:layout_height="21dp"
             android:layout_weight="0"
             android:scaleType="fitXY"
-            app:tint="?colorOnTertiaryContainer"
+            app:tint="?colorOnSurface"
             android:src="@drawable/rss" />
 
         <TextView
@@ -43,7 +43,7 @@
             android:paddingEnd="16dp"
             android:singleLine="true"
             tools:text="Feed title"
-            android:textColor="?colorOnTertiaryContainer"
+            android:textColor="?colorOnSurface"
             android:textSize="14sp" />
 
         <TextView
@@ -55,7 +55,7 @@
             android:textAlignment="viewEnd"
             android:singleLine="true"
             tools:text="3200"
-            android:textColor="?colorTertiary"
+            android:textColor="?colorOnSurface"
             android:textSize="14sp" />
 
         <!-- <ImageButton
